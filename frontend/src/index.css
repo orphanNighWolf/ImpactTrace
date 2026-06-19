@@ -1,0 +1,63 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-width: 1280px;
+  min-height: 100vh;
+  background: #0f0f0f;
+  color: #f5f5f5;
+  font-family: Inter, ui-sans-serif, system-ui, sans-serif;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+.react-flow__background {
+  background-color: #0f0f0f;
+}
+
+.react-flow__controls {
+  background: #1a1a1a;
+  border: 1px solid #303030;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.react-flow__controls-button {
+  background: #1a1a1a;
+  border-bottom: 1px solid #303030;
+  color: #f5f5f5;
+}
+
+.react-flow__controls-button:hover {
+  background: #242424;
+}
+
+.react-flow__edge-path {
+  stroke: #737373;
+  stroke-width: 2;
+}
+
+.react-flow__edge-text {
+  fill: #d4d4d4;
+  font-family: JetBrains Mono, ui-monospace, monospace;
+  font-size: 11px;
+}
+
+.node-shape-file {
+  clip-path: polygon(0 0, calc(100% - 18px) 0, 100% 18px, 100% 100%, 0 100%);
+}
+
+.node-shape-bug {
+  clip-path: polygon(22% 0, 78% 0, 100% 50%, 78% 100%, 22% 100%, 0 50%);
+}
